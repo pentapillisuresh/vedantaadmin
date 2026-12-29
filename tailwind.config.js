@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default {content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{fontFamily:{sans:['Inter','ui-sans-serif','system-ui','sans-serif']},colors:{ink:'#202d43',navy:{950:'#0d192e',900:'#14243f',800:'#1c3153'},brand:{50:'#edf3ff',100:'#dce8ff',500:'#4670ba',600:'#2e55a0',700:'#254785'},gold:'#cfa56a',canvas:'#f4f6fa'},boxShadow:{panel:'0 2px 5px rgba(19,35,60,.035), 0 0 0 1px rgba(32,48,75,.045)'}}},plugins:[]}
